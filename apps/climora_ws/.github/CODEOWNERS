@@ -1,0 +1,7 @@
+# التعديل على الحزم المشتركة يتطلب مراجعة مالكها (قرار مينا: data وkit_ui لتطبيق الموظفين)
+/packages/kit_ui/       @mina-staff-owner
+/packages/data/         @mina-staff-owner
+/packages/data_sync/    @mina-staff-owner
+/apps/staff/            @mina-staff-owner
+/apps/patient/          @mina-patient-owner
+# استبدل الأسماء بحسابات GitHub الفعلية

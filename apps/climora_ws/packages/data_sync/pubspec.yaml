@@ -1,0 +1,9 @@
+name: data_sync
+description: محرك المزامنة والتخزين المحلي لتطبيق الموظفين فقط. تطبيق المريض لا يعتمد عليه.
+publish_to: none
+resolution: workspace
+environment:
+  sdk: ^3.6.0
+dev_dependencies:
+  test: ^1.25.0
+  lints: ^5.0.0

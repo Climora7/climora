@@ -1,0 +1,317 @@
+{
+  "@@locale": "en",
+  "appName": "CLIMORA",
+  "loginTitle": "Sign in",
+  "loginSubtitle": "Use your email and password to manage the clinic.",
+  "email": "Email",
+  "password": "Password",
+  "signIn": "Sign in",
+  "signOut": "Sign out",
+  "fieldRequired": "This field is required",
+  "invalidCredentials": "The email or password is incorrect. Check them and try again.",
+  "networkError": "Could not reach the server. Check your connection and try again.",
+  "retry": "Retry",
+  "offline": "You are offline. Working with data saved on this device.",
+  "more": "More",
+  "loading": "Loading",
+  "noAccessTitle": "Your account has no active clinic",
+  "noAccessBody": "You signed in, but there is no active membership for your account. Ask the hospital admin to activate it.",
+  "sessionErrorTitle": "Could not load your permissions",
+  "switchRole": "Switch role",
+  "switchClinic": "Switch clinic",
+  "roleOrgAdmin": "Hospital admin",
+  "roleDoctor": "Doctor",
+  "roleSecretary": "Secretary",
+  "navOverview": "Overview",
+  "navClinics": "Clinics",
+  "navTeam": "Team",
+  "navImport": "Excel import",
+  "navAudit": "Audit log",
+  "navSettings": "Settings",
+  "navToday": "Today",
+  "navCalendar": "Booking & calendar",
+  "navReception": "Reception & queue",
+  "navPatients": "Patients",
+  "navPayments": "Payments",
+  "navAppointments": "Appointments",
+  "comingSoonTitle": "This screen is being built",
+  "comingSoonBody": "It will appear here in an upcoming build phase.",
+  "demoDataNotice": "Demo data for design preview only. Not connected to the database yet.",
+  "todayLoadError": "Could not load today's data",
+  "nextPatientLabel": "Next patient",
+  "nextPatientNone": "No patients waiting right now",
+  "waitingSince": "Waiting for {minutes} min",
+  "@waitingSince": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "kpiAppointments": "Today's appointments",
+  "kpiWaiting": "Waiting",
+  "kpiCompleted": "Completed",
+  "kpiAvgWait": "Average wait",
+  "kpiCancelled": "Cancelled & no-show",
+  "kpiCollected": "Collected today",
+  "minutesUnit": "min",
+  "currencyEgp": "EGP",
+  "liveQueue": "Today's queue",
+  "queueEmptyTitle": "No appointments today",
+  "queueEmptyBody": "Clinic appointments will appear here as soon as they are booked.",
+  "colNumber": "#",
+  "colPatient": "Patient",
+  "colTime": "Time",
+  "colType": "Type",
+  "colStatus": "Status",
+  "statusBooked": "Booked",
+  "statusConfirmed": "Confirmed",
+  "statusCheckedIn": "Checked in",
+  "statusInConsultation": "In consultation",
+  "statusCompleted": "Completed",
+  "statusCancelled": "Cancelled",
+  "statusNoShow": "No-show",
+  "syncTooltip": "Sync now",
+  "syncing": "Syncing…",
+  "syncFailed": "Sync failed. We will retry automatically.",
+  "syncNever": "Not synced yet",
+  "syncLast": "Last sync: {time}",
+  "@syncLast": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "pendingChanges": "{count} changes waiting to send",
+  "@pendingChanges": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "needsAttention": "{count} need your attention",
+  "@needsAttention": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "emptyTodayTitle": "No appointments today",
+  "localDbError": "Could not open the local database",
+  "navAccounts": "Accounts",
+  "accountsSubtitle": "{count} accounts",
+  "@accountsSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "accountsListTitle": "Accounts list",
+  "accountsLoadError": "Could not load new accounts",
+  "onlineOnlyNote": "This screen needs an internet connection.",
+  "accountsEmptyTitle": "No accounts yet",
+  "accountsEmptyBody": "Patient and team accounts will appear here as soon as they register.",
+  "accountsNoMatch": "No accounts match your search",
+  "searchAccountsHint": "Search by name, phone or email",
+  "refresh": "Refresh",
+  "colAccountName": "Name",
+  "colPhone": "Phone",
+  "colEmail": "Email",
+  "colCreated": "Signed up",
+  "colActions": "Action",
+  "linkExisting": "Link to existing file",
+  "createNew": "Assign a new file number",
+  "cancel": "Cancel",
+  "linkDialogTitle": "Link account to a patient file",
+  "linkSearchHint": "Search by file number, name or phone",
+  "linkSearchHintExact": "Enter the full file number or phone number",
+  "linkSearchPrompt": "Type at least 2 characters to search.",
+  "linkNoResults": "No matching files.",
+  "linkConfirm": "Link",
+  "noFileNumber": "No file number",
+  "linkSuccess": "Account linked to the file.",
+  "createSuccess": "The account now has its file number.",
+  "failPatientUnavailable": "This file cannot be linked: it is linked to another account or does not exist.",
+  "failDuplicateFile": "This file number belongs to another patient.",
+  "failForbidden": "You do not have permission for this action.",
+  "failOffline": "Could not reach the server. This action needs internet.",
+  "failUnknown": "Something went wrong. Please try again.",
+  "loginWelcome": "Welcome back",
+  "loginHelp": "Sign in with your account to continue working in the clinic.",
+  "taglineLine1": "Your Clinic.",
+  "taglineLine2": "Smarter.",
+  "taglineBody": "A complete clinic management platform: from booking to patient follow-up, fast and secure, and it keeps working when the internet drops.",
+  "featAppointments": "Smart appointments",
+  "featPatients": "Patient management",
+  "featRecords": "Medical records",
+  "featPrescriptions": "Prescriptions",
+  "featReports": "Insightful reports",
+  "accountsByAdminTitle": "Don't have an account?",
+  "accountsByAdminBody": "Team accounts are created by the hospital admin. Ask them to invite you.",
+  "secureConnection": "Encrypted, secure connection",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "switchLanguage": "Change language",
+  "filterAll": "All",
+  "filterUnlinked": "Unlinked",
+  "filterSuspended": "Suspended",
+  "colFile": "File no.",
+  "colLastSignIn": "Last sign-in",
+  "neverSignedIn": "Never signed in",
+  "viewDetails": "Details",
+  "loadMore": "Load more",
+  "accStatusActive": "Active",
+  "accStatusSuspended": "Suspended",
+  "linkedBadge": "Linked to a file",
+  "unlinkedBadge": "Unlinked",
+  "linkDialogHint": "Appointments the patient booked are merged into the existing file, then their temporary record is removed.",
+  "fileNumberDialogTitle": "Assign a new file number",
+  "fileNumberDialogBody": "The number will be recorded on {name}'s current record and linked to it.",
+  "@fileNumberDialogBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "fileNumberLabel": "File number",
+  "createFileConfirm": "Assign number",
+  "accountDetailsTitle": "Account details",
+  "accountNotLoaded": "Could not show the account details",
+  "backToList": "Back to the list",
+  "back": "Back",
+  "sectionAccount": "Account information",
+  "labelRoles": "Role",
+  "rolePatient": "Patient",
+  "sectionFile": "Medical file",
+  "unlinkedNote": "This account has no file number yet. The patient can book, but without a file number.",
+  "sectionManage": "Manage account",
+  "orgAdminOnlyNote": "Only the hospital admin can suspend or activate accounts.",
+  "cannotSuspendSelfNote": "You cannot suspend your own account.",
+  "suspendAccount": "Suspend account",
+  "activateAccount": "Activate account",
+  "suspendedNoReason": "This account is suspended.",
+  "suspendedWithReason": "This account is suspended. Reason: {reason}",
+  "@suspendedWithReason": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "suspendDialogTitle": "Suspend {name}'s account?",
+  "@suspendDialogTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "suspendDialogBody": "The account will be blocked from all data immediately, and its owner will see that it is suspended. You can reactivate it later.",
+  "reasonOptional": "Reason for suspension (optional)",
+  "confirmSuspend": "Suspend account",
+  "activateDialogTitle": "Activate {name}'s account?",
+  "@activateDialogTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "activateDialogBody": "The account will work again immediately.",
+  "confirmActivate": "Activate account",
+  "suspendSuccess": "Account suspended.",
+  "activateSuccess": "Account activated.",
+  "patientsSubtitle": "{count} patients",
+  "@patientsSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "patientsListTitle": "Patient files",
+  "searchPatientsHint": "Search by name, phone or file number",
+  "newPatient": "New patient",
+  "patientsEmptyTitle": "No patients yet",
+  "patientsEmptyBody": "Start by adding the first patient, or import an Excel file from the admin panel.",
+  "patientsNoMatch": "No patients match your search",
+  "showingFirst": "Showing the first {count} results. Narrow your search for more precise results.",
+  "@showingFirst": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pendingSendBadge": "Not sent yet",
+  "hasAccountBadge": "Has an account",
+  "patientSaved": "Patient saved on this device. It will be sent to the server when a connection is available.",
+  "patientFormTitle": "New patient",
+  "patientNameLabel": "Full name",
+  "patientPhoneLabel": "Phone number",
+  "patientFileOptional": "File number (optional)",
+  "birthDateLabel": "Date of birth (year-month-day)",
+  "genderLabel": "Gender",
+  "genderFemale": "Female",
+  "genderMale": "Male",
+  "addressLabel": "Address",
+  "emergencyNameLabel": "Emergency contact name",
+  "emergencyPhoneLabel": "Emergency contact phone",
+  "savePatient": "Save",
+  "phoneLandlineWarning": "Not a mobile number. It will be saved as entered.",
+  "issueInvalidName": "Enter a name of at least 2 characters.",
+  "issueInvalidPhone": "Invalid mobile number. It starts with 010, 011, 012 or 015 and has 11 digits.",
+  "issueInvalidEmergencyPhone": "The emergency phone number is invalid.",
+  "issueDuplicateFile": "This file number belongs to another patient.",
+  "issueFutureBirth": "Date of birth cannot be in the future.",
+  "issueInvalidBirth": "Enter the date as 2001-04-23 or 23/04/2001.",
+  "duplicateTitle": "A patient with the same name and phone exists",
+  "duplicateBody": "{name} (file {file}). Create a new file anyway?",
+  "@duplicateBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "file": {
+        "type": "String"
+      }
+    }
+  },
+  "createAnyway": "Create anyway",
+  "patientDetailsTitle": "Patient file",
+  "labelBirth": "Date of birth",
+  "close": "Close",
+  "attentionTitle": "Needs your attention",
+  "attentionBody": "The server did not accept these changes. Review them, then retry or discard.",
+  "attentionEmpty": "No changes need your attention.",
+  "errDuplicate": "Duplicate data on the server, such as a file number already in use.",
+  "errForbidden": "You do not have permission for this action.",
+  "errConflict": "Conflicts with other data on the server.",
+  "errOther": "The server rejected this change.",
+  "discardTitle": "Discard this change?",
+  "discardBody": "The patient will be removed from this device and will not be sent to the server.",
+  "discardChange": "Discard change",
+  "fileNumberOptionalLabel": "File number (optional)",
+  "fileNumberAutoHint": "Leave empty and the system assigns the next number automatically.",
+  "failAccountAlreadyLinked": "This account is already linked to a file.",
+  "failAccountNotFound": "Account not found.",
+  "failCannotSuspendSelf": "You cannot suspend your own account.",
+  "failInvalidInput": "The entered data is not valid.",
+  "whatsappLabel": "WhatsApp",
+  "accountSuspendedTitle": "Your account has been suspended",
+  "accountSuspendedBody": "The hospital admin suspended this account. Contact them to have it reactivated.",
+  "accountSuspendedReason": "Reason: {reason}",
+  "@accountSuspendedReason": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "errFourParts": "The name must have four parts (four words)."
+}

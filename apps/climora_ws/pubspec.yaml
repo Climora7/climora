@@ -1,0 +1,23 @@
+name: climora_workspace
+publish_to: none
+environment:
+  sdk: ^3.6.0
+workspace:
+  - apps/staff
+  - packages/kit_ui
+  - packages/data
+  - packages/data_sync
+  # - apps/patient   # يضيفها Claude الأول عند إنشاء تطبيق المريض
+dev_dependencies:
+  melos: ^6.2.0
+melos:
+  name: climora
+  scripts:
+    analyze:
+      run: melos exec -- flutter analyze
+      description: تحليل كل الحزم
+    test:
+      run: melos exec -c 1 --dir-exists=test -- flutter test
+      description: تشغيل كل الاختبارات
+    gen:
+      run: melos exec --depends-on=build_runner -- dart run build_runner build -d

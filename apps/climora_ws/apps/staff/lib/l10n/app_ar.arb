@@ -1,0 +1,317 @@
+{
+  "@@locale": "ar",
+  "appName": "CLIMORA",
+  "loginTitle": "تسجيل الدخول",
+  "loginSubtitle": "ادخل ببريدك وكلمة المرور لإدارة العيادة.",
+  "email": "البريد الإلكتروني",
+  "password": "كلمة المرور",
+  "signIn": "دخول",
+  "signOut": "تسجيل الخروج",
+  "fieldRequired": "هذا الحقل مطلوب",
+  "invalidCredentials": "البريد أو كلمة المرور غير صحيحين. راجعهما وحاول مرة أخرى.",
+  "networkError": "تعذّر الاتصال بالخادم. تأكد من الإنترنت وأعد المحاولة.",
+  "retry": "إعادة المحاولة",
+  "offline": "أنت غير متصل. تعمل على البيانات المحفوظة على الجهاز.",
+  "more": "المزيد",
+  "loading": "جارٍ التحميل",
+  "noAccessTitle": "حسابك غير مفعّل لأي عيادة",
+  "noAccessBody": "سجّلت الدخول بنجاح، لكن لا توجد عضوية فعّالة لحسابك. تواصل مع مدير المستشفى لتفعيلها.",
+  "sessionErrorTitle": "تعذّر تحميل صلاحياتك",
+  "switchRole": "تبديل الدور",
+  "switchClinic": "تبديل العيادة",
+  "roleOrgAdmin": "مدير المستشفى",
+  "roleDoctor": "طبيب",
+  "roleSecretary": "سكرتارية",
+  "navOverview": "نظرة عامة",
+  "navClinics": "العيادات",
+  "navTeam": "الفريق",
+  "navImport": "استيراد Excel",
+  "navAudit": "سجل التدقيق",
+  "navSettings": "الإعدادات",
+  "navToday": "اليوم",
+  "navCalendar": "الحجز والتقويم",
+  "navReception": "الاستقبال والطابور",
+  "navPatients": "المرضى",
+  "navPayments": "المدفوعات",
+  "navAppointments": "المواعيد",
+  "comingSoonTitle": "هذه الشاشة قيد البناء",
+  "comingSoonBody": "ستظهر هنا بعد المرحلة القادمة من التنفيذ.",
+  "demoDataNotice": "بيانات تجريبية لعرض التصميم فقط، ولم ترتبط بقاعدة البيانات بعد.",
+  "todayLoadError": "تعذّر تحميل بيانات اليوم",
+  "nextPatientLabel": "المريض التالي",
+  "nextPatientNone": "لا يوجد مرضى منتظرون الآن",
+  "waitingSince": "ينتظر منذ {minutes} د",
+  "@waitingSince": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "kpiAppointments": "مواعيد اليوم",
+  "kpiWaiting": "في الانتظار",
+  "kpiCompleted": "اكتمل كشفهم",
+  "kpiAvgWait": "متوسط الانتظار",
+  "kpiCancelled": "ملغي وتغيّب",
+  "kpiCollected": "المحصّل اليوم",
+  "minutesUnit": "د",
+  "currencyEgp": "ج.م",
+  "liveQueue": "طابور اليوم",
+  "queueEmptyTitle": "لا توجد مواعيد اليوم",
+  "queueEmptyBody": "ستظهر هنا مواعيد العيادة فور حجزها.",
+  "colNumber": "#",
+  "colPatient": "المريض",
+  "colTime": "الموعد",
+  "colType": "النوع",
+  "colStatus": "الحالة",
+  "statusBooked": "محجوز",
+  "statusConfirmed": "مؤكد",
+  "statusCheckedIn": "حاضر",
+  "statusInConsultation": "داخل الكشف",
+  "statusCompleted": "انتهى",
+  "statusCancelled": "ملغي",
+  "statusNoShow": "تغيّب",
+  "syncTooltip": "مزامنة الآن",
+  "syncing": "جارٍ المزامنة…",
+  "syncFailed": "تعذّرت المزامنة. سنعيد المحاولة تلقائيًا.",
+  "syncNever": "لم تتم مزامنة بعد",
+  "syncLast": "آخر مزامنة: {time}",
+  "@syncLast": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "pendingChanges": "{count} تغيير ينتظر الإرسال",
+  "@pendingChanges": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "needsAttention": "{count} تحتاج انتباهك",
+  "@needsAttention": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "emptyTodayTitle": "لا توجد مواعيد اليوم",
+  "localDbError": "تعذّر فتح قاعدة البيانات المحلية",
+  "navAccounts": "الحسابات",
+  "accountsSubtitle": "{count} حساب",
+  "@accountsSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "accountsListTitle": "قائمة الحسابات",
+  "accountsLoadError": "تعذّر تحميل الحسابات الجديدة",
+  "onlineOnlyNote": "هذه الشاشة تحتاج اتصالًا بالإنترنت.",
+  "accountsEmptyTitle": "لا توجد حسابات بعد",
+  "accountsEmptyBody": "ستظهر هنا حسابات المرضى والفريق فور تسجيلها.",
+  "accountsNoMatch": "لا توجد حسابات مطابقة للبحث",
+  "searchAccountsHint": "ابحث بالاسم أو التليفون أو البريد",
+  "refresh": "تحديث",
+  "colAccountName": "الاسم",
+  "colPhone": "التليفون",
+  "colEmail": "البريد",
+  "colCreated": "تاريخ التسجيل",
+  "colActions": "الإجراء",
+  "linkExisting": "اربط بملف موجود",
+  "createNew": "أعطِ رقم ملف جديد",
+  "cancel": "إلغاء",
+  "linkDialogTitle": "ربط الحساب بملف مريض",
+  "linkSearchHint": "ابحث برقم الملف أو الاسم أو التليفون",
+  "linkSearchHintExact": "اكتب رقم الملف أو رقم التليفون كاملًا",
+  "linkSearchPrompt": "اكتب حرفين على الأقل للبحث.",
+  "linkNoResults": "لا توجد ملفات مطابقة.",
+  "linkConfirm": "اربط",
+  "noFileNumber": "بدون رقم ملف",
+  "linkSuccess": "تم ربط الحساب بالملف.",
+  "createSuccess": "تم إعطاء الحساب رقم الملف.",
+  "failPatientUnavailable": "الملف غير متاح للربط: مرتبط بحساب آخر أو غير موجود.",
+  "failDuplicateFile": "رقم الملف مستخدم لمريض آخر.",
+  "failForbidden": "ليست لديك صلاحية لهذا الإجراء.",
+  "failOffline": "تعذّر الاتصال بالخادم. هذه العملية تحتاج إنترنت.",
+  "failUnknown": "حدث خطأ غير متوقع. حاول مرة أخرى.",
+  "loginWelcome": "مرحبًا بعودتك",
+  "loginHelp": "ادخل ببيانات حسابك لمتابعة العمل في العيادة.",
+  "taglineLine1": "عيادتك.",
+  "taglineLine2": "بذكاء أكبر.",
+  "taglineBody": "منصة متكاملة لإدارة العيادات: من حجز الكشف حتى متابعة المريض، بسرعة وأمان، وتعمل حتى لو انقطع الإنترنت.",
+  "featAppointments": "حجز ذكي للمواعيد",
+  "featPatients": "إدارة المرضى",
+  "featRecords": "ملفات طبية",
+  "featPrescriptions": "روشتات",
+  "featReports": "تقارير واضحة",
+  "accountsByAdminTitle": "ليس لديك حساب؟",
+  "accountsByAdminBody": "حسابات الفريق يُنشئها مدير المستشفى. اطلب منه دعوتك.",
+  "secureConnection": "اتصال مشفّر وآمن",
+  "showPassword": "إظهار كلمة المرور",
+  "hidePassword": "إخفاء كلمة المرور",
+  "switchLanguage": "تغيير اللغة",
+  "filterAll": "الكل",
+  "filterUnlinked": "غير مرتبط",
+  "filterSuspended": "موقوف",
+  "colFile": "رقم الملف",
+  "colLastSignIn": "آخر دخول",
+  "neverSignedIn": "لم يسجّل دخولًا",
+  "viewDetails": "التفاصيل",
+  "loadMore": "تحميل المزيد",
+  "accStatusActive": "نشط",
+  "accStatusSuspended": "موقوف",
+  "linkedBadge": "مرتبط بملف",
+  "unlinkedBadge": "غير مرتبط",
+  "linkDialogHint": "يُدمج ما حجزه المريض من مواعيد في الملف الموجود، ثم يُحذف سجله المؤقت.",
+  "fileNumberDialogTitle": "إعطاء رقم ملف جديد",
+  "fileNumberDialogBody": "سيُسجَّل الرقم على سجل {name} الحالي ويُربط به.",
+  "@fileNumberDialogBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "fileNumberLabel": "رقم الملف",
+  "createFileConfirm": "أعطِ الرقم",
+  "accountDetailsTitle": "تفاصيل الحساب",
+  "accountNotLoaded": "تعذّر عرض تفاصيل الحساب",
+  "backToList": "العودة للقائمة",
+  "back": "رجوع",
+  "sectionAccount": "بيانات الحساب",
+  "labelRoles": "الصفة",
+  "rolePatient": "مريض",
+  "sectionFile": "الملف الطبي",
+  "unlinkedNote": "لم يُعطَ هذا الحساب رقم ملف بعد. يستطيع المريض الحجز، لكن بدون رقم ملف.",
+  "sectionManage": "إدارة الحساب",
+  "orgAdminOnlyNote": "إيقاف الحسابات وتفعيلها لمدير المستشفى فقط.",
+  "cannotSuspendSelfNote": "لا يمكنك إيقاف حسابك أنت.",
+  "suspendAccount": "إيقاف الحساب",
+  "activateAccount": "تفعيل الحساب",
+  "suspendedNoReason": "هذا الحساب موقوف.",
+  "suspendedWithReason": "هذا الحساب موقوف. السبب: {reason}",
+  "@suspendedWithReason": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "suspendDialogTitle": "إيقاف حساب {name}؟",
+  "@suspendDialogTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "suspendDialogBody": "سيُحجب الحساب فورًا عن كل البيانات، وسيرى صاحبه أن حسابه موقوف. يمكنك إعادة تفعيله لاحقًا.",
+  "reasonOptional": "سبب الإيقاف (اختياري)",
+  "confirmSuspend": "أوقف الحساب",
+  "activateDialogTitle": "تفعيل حساب {name}؟",
+  "@activateDialogTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "activateDialogBody": "سيعود الحساب للعمل فورًا.",
+  "confirmActivate": "فعّل الحساب",
+  "suspendSuccess": "تم إيقاف الحساب.",
+  "activateSuccess": "تم تفعيل الحساب.",
+  "patientsSubtitle": "{count} مريض",
+  "@patientsSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "patientsListTitle": "ملفات المرضى",
+  "searchPatientsHint": "ابحث بالاسم أو التليفون أو رقم الملف",
+  "newPatient": "مريض جديد",
+  "patientsEmptyTitle": "لا يوجد مرضى بعد",
+  "patientsEmptyBody": "ابدأ بإضافة أول مريض، أو استورد ملف Excel من لوحة الإدارة.",
+  "patientsNoMatch": "لا يوجد مريض مطابق للبحث",
+  "showingFirst": "يعرض أول {count} نتيجة. ضيّق البحث لنتائج أدق.",
+  "@showingFirst": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pendingSendBadge": "لم يُرسل بعد",
+  "hasAccountBadge": "لديه حساب",
+  "patientSaved": "تم حفظ المريض على هذا الجهاز، وسيُرسل للخادم عند توفر الاتصال.",
+  "patientFormTitle": "مريض جديد",
+  "patientNameLabel": "الاسم الكامل",
+  "patientPhoneLabel": "رقم التليفون",
+  "patientFileOptional": "رقم الملف (اختياري)",
+  "birthDateLabel": "تاريخ الميلاد (سنة-شهر-يوم)",
+  "genderLabel": "النوع",
+  "genderFemale": "أنثى",
+  "genderMale": "ذكر",
+  "addressLabel": "العنوان",
+  "emergencyNameLabel": "اسم جهة الطوارئ",
+  "emergencyPhoneLabel": "تليفون الطوارئ",
+  "savePatient": "حفظ",
+  "phoneLandlineWarning": "رقم غير محمول، وسيُحفظ كما هو.",
+  "issueInvalidName": "اكتب اسمًا من حرفين على الأقل.",
+  "issueInvalidPhone": "رقم الموبايل غير صالح. يبدأ بـ 010 أو 011 أو 012 أو 015 ويتكون من 11 رقمًا.",
+  "issueInvalidEmergencyPhone": "تليفون الطوارئ غير صالح.",
+  "issueDuplicateFile": "رقم الملف مستخدم لمريض آخر.",
+  "issueFutureBirth": "تاريخ الميلاد لا يمكن أن يكون في المستقبل.",
+  "issueInvalidBirth": "اكتب التاريخ بصيغة 2001-04-23 أو 23/04/2001.",
+  "duplicateTitle": "يوجد مريض بنفس الاسم والتليفون",
+  "duplicateBody": "{name} (ملف {file}). هل تريد إنشاء ملف جديد على أي حال؟",
+  "@duplicateBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "file": {
+        "type": "String"
+      }
+    }
+  },
+  "createAnyway": "أنشئ على أي حال",
+  "patientDetailsTitle": "ملف المريض",
+  "labelBirth": "تاريخ الميلاد",
+  "close": "إغلاق",
+  "attentionTitle": "تحتاج انتباهك",
+  "attentionBody": "هذه التعديلات لم يقبلها الخادم. راجعها، ثم أعد المحاولة أو احذفها.",
+  "attentionEmpty": "لا توجد تعديلات تحتاج انتباهك.",
+  "errDuplicate": "بيانات مكررة على الخادم، مثل رقم ملف مستخدم.",
+  "errForbidden": "ليست لديك صلاحية لهذه العملية.",
+  "errConflict": "تعارض مع بيانات أخرى على الخادم.",
+  "errOther": "رفض الخادم هذا التعديل.",
+  "discardTitle": "حذف هذا التعديل؟",
+  "discardBody": "سيُحذف المريض من هذا الجهاز ولن يُرسل للخادم.",
+  "discardChange": "حذف التعديل",
+  "fileNumberOptionalLabel": "رقم الملف (اختياري)",
+  "fileNumberAutoHint": "اتركه فارغًا ليولّد النظام الرقم التالي تلقائيًا.",
+  "failAccountAlreadyLinked": "هذا الحساب مرتبط بملف بالفعل.",
+  "failAccountNotFound": "الحساب غير موجود.",
+  "failCannotSuspendSelf": "لا يمكنك إيقاف حسابك أنت.",
+  "failInvalidInput": "البيانات المُدخلة غير صالحة.",
+  "whatsappLabel": "واتساب",
+  "accountSuspendedTitle": "تم إيقاف حسابك",
+  "accountSuspendedBody": "أوقف مدير المستشفى هذا الحساب. تواصل معه لإعادة تفعيله.",
+  "accountSuspendedReason": "السبب: {reason}",
+  "@accountSuspendedReason": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "errFourParts": "الاسم يجب أن يكون رباعيًا (أربع كلمات)."
+}

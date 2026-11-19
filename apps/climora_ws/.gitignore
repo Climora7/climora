@@ -1,0 +1,9 @@
+.dart_tool/
+build/
+.flutter-plugins*
+*.g.dart
+*.freezed.dart
+env/*.json
+!env/dev.example.json
+.idea/
+.vscode/
